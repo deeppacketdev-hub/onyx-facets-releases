@@ -1,0 +1,30 @@
+name: ✨ Accessory idea
+description: Suggest a new accessory, set or color
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to wear?
+      description: Describe the accessory, set or color. Original ideas only, please, no other games' or brands' designs.
+    validations:
+      required: true
+  - type: dropdown
+    id: slot
+    attributes:
+      label: Where does it go?
+      options:
+        - Head (hat, helmet, mask)
+        - Ears or horns
+        - Face (glasses, mustache)
+        - Clothing (top or trousers)
+        - Back (wings, backpack, weapon)
+        - Cape
+        - Tail
+        - A full set
+        - A new color for an existing item
+  - type: textarea
+    id: refs
+    attributes:
+      label: Sketches or references
+      description: Drawings, pixel art or photos that show the idea.

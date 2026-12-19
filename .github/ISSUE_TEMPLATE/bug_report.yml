@@ -1,0 +1,80 @@
+name: 🐞 Bug report
+description: Accessories don't show, look wrong, or the game crashes with Onyx Facets
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Problems with the launcher itself (installing, accounts, the Wardrobe window) go to the [Onyx Launcher issues](https://github.com/deeppacketdev-hub/onyx-launcher/issues).
+  - type: input
+    id: mod-version
+    attributes:
+      label: Onyx Facets version
+      description: The `onyx-facets-…jar` file name in the instance's `mods` folder ends with it.
+      placeholder: "0.4.0"
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft and Fabric Loader version
+      placeholder: "1.21.11, Fabric Loader 0.18.1"
+    validations:
+      required: true
+  - type: input
+    id: launcher
+    attributes:
+      label: Onyx Launcher version and platform
+      description: Settings > About.
+      placeholder: "1.2.8, macOS 15.4 Apple Silicon"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - The game crashes or won't start
+        - Accessories don't show up
+        - An accessory looks wrong (position, texture, animation)
+        - Badges or skins
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Which accessory or set?
+      description: Its name in the Wardrobe, if the problem is with a specific one.
+      placeholder: "Golden Seraph wings"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Other mods in the instance, especially ones that change player rendering (shaders, Sodium, Iris, Essential, other cosmetics mods).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        If the game crashed, paste the Console output from Onyx (use **Copy all**) or `logs/latest.log` from the instance folder. Read it through first and remove anything personal.
+      render: shell
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video
+      description: Drag files here. For a wrong-looking accessory, a screenshot in game helps most.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues.
+          required: true

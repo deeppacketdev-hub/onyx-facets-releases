@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🚀 Onyx Launcher issues
+    url: https://github.com/deeppacketdev-hub/onyx-launcher/issues
+    about: Problems with the launcher itself, the Wardrobe window or accounts.
+  - name: 📖 Onyx Wiki
+    url: https://github.com/deeppacketdev-hub/onyx-launcher/wiki
+    about: Guides for installation, mods, accounts, friends and more.
+  - name: 🌐 Website
+    url: https://onyxlauncher.xyz
+    about: News and downloads.
